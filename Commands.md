@@ -2,7 +2,7 @@
 Command: `/heads or /ch`\
 Permission: `heads.use`
 
-## Sub-Commands****
+## Sub-Commands
 ### `add/remove`
 
 add/remove is used to either add or delete Heads from your Collection. You can also save your Skin Texture Value to the Collection with the -t Parameter but requires `heads.use.saveastexture`
