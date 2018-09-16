@@ -31,4 +31,4 @@ Returns an Base64 String as Texture Value from an ItemStack/Block
 
 ### wrapPlayer(OfflinePlayer player)
 
-Returns an Instance of an wrapped Player for extra Methods you can use to change the Categories of an Player, get the saved Heads from an Player and get the Search/Get History
+Returns an Instance of an wrapped Player for extra Methods you can use to change the Categories of an Player, get the saved Heads from an Player and get the Search/Get History see [CustomHeadsPlayer](https://github.com/MrSteinMC/CustomHeads/wiki/API---CustomHeadsPlayer)
