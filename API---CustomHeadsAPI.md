@@ -9,14 +9,13 @@ Rotation can be set with `facing`
 
 ***
 
-### getAlphabetHead(String input, CSkullType type)
+### getAlphabetHead(String input, HeadFontType fontType)
 
-Returns an Texture Head with an Character or Number on it
-SkullType can be: WOOD, STONE
+Get the Character from the Font 
 
 ***
 
-### writeText(String text, Location location, CSkullType type)
+### writeText(String text, Location location, HeadFontType fontType)
 
 Writes an Text like /heads write from left to right.
 Rotation of the Text is determined by the Yaw of the Location
