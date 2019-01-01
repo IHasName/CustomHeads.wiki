@@ -42,3 +42,9 @@ This Command will show you the Get/Search History of an Player (It can either be
 This Command will give you an Player Head from the Name specified before.
 
 **Permission**: `heads.use.more.get`
+
+## Other Permissions
+### Permission to view:
+* a Category: `heads.viewCategory.<categoryname>`
+* a Menu: Default -> `heads.view.menu.<menuname>` else it'll be the Permission defined in the associated `Json File` (e.g. settings.json)
+* Permissions under the Categories: `heads.view.permissions`
