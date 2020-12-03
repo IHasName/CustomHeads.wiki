@@ -1,6 +1,6 @@
 # If you are consistently getting a Rate Limit Error you can follow this short Tutorial on how to download it manually
 
-1. Go to the Releases on GitHub [Found here](https://github.com/IHasName/CustomHeads/releases)
+1. Go to the Releases on GitHub. Can be found [here](https://github.com/IHasName/CustomHeads/tags)
 2. Look for your Plugin Version (e.g. 3.0.1)
 3. Download your Language from the Assets
 4. Go to your Server Files and go into the CustomHeads Folder
