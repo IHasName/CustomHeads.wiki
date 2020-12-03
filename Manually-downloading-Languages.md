@@ -1,0 +1,14 @@
+# If you are consistently getting a Rate Limit Error you can follow this short Tutorial on how to download it manually
+
+1. Go to the Releases on GitHub [Found here](https://github.com/IHasName/CustomHeads/releases)
+2. Look for your Plugin Version (e.g. 3.0.1)
+3. Download your Language from the Assets
+4. Go to your Server Files and go into the CustomHeads Folder
+5. If there isnt a Folder named "language" create it and open it
+6. Put the Zip File into the Folder and Unzip it (There should now be a Folder named like the Zip File)
+7. You're all set! Restart the Server and it should work just fine
+
+## Trouble Shooting
+- Make sure your Language isnt dublicated in the Folder (e.g. en_EN -> en_EN -> ...)
+
+If you still need help consider joining my [Discord](https://discord.gg/wc5AzEm)
