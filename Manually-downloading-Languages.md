@@ -1,4 +1,4 @@
-# If you are consistently getting a Rate Limit Error you can follow this short Tutorial on how to download it manually
+# If you are consistently getting a Rate Limit or an 'Connection Refused' Error you can follow this short Guide on how to download it manually
 
 1. Go to the Releases on GitHub. Can be found [here](https://github.com/IHasName/CustomHeads/tags)
 2. Look for your Plugin Version (e.g. 3.0.1)
@@ -10,5 +10,6 @@
 
 ## Trouble Shooting
 - Make sure your Language isnt dublicated in the Folder (e.g. en_EN -> en_EN -> ...)
+- Make sure to double check the set Version in your Config. (CustomHeads auto detects your System Language shch might not be the one available for download)
 
 If you still need help consider joining my [Discord](https://discord.gg/wc5AzEm)
