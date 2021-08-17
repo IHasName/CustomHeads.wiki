@@ -10,6 +10,6 @@
 
 ## Trouble Shooting
 - Make sure your Language isnt dublicated in the Folder (e.g. en_EN -> en_EN -> ...)
-- Make sure to double check the set Version in your Config. (CustomHeads auto detects your System Language shch might not be the one available for download)
+- Make sure to double check the set Language in your Config. (CustomHeads auto detects your System Language shch might not be the one available for download)
 
 If you still need help consider joining my [Discord](https://discord.gg/wc5AzEm)
