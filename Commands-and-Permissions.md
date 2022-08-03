@@ -62,3 +62,6 @@ This Command will give you an Player Head from the Name specified before.
   * heads.viewCategory.mobs
 * a Menu: Default -> `heads.view.menu.<menuname>` else it'll be the Permission defined in the associated `Json File` (e.g. settings.json)
 * Permissions under the Categories: `heads.view.permissions`
+
+### Unlocking Heads with Permissions:
+Currently it's only possible to unlock all Heads with Permissions with `heads.unlockAllHeads.<category>`
