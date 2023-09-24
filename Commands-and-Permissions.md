@@ -45,8 +45,8 @@ This Command will give you an Player Head from the Name specified before.
 
 ## Other Permissions
 ### Permission to view:
-* a Category: `heads.viewCategory.<categoryname>`\
-`heads.viewCategory.*` will unlock all Categories and Heads for the Player (If you only want the Categories to be unlocked you need to copy [this](https://paste.ee/p/1Qyed) Permissions List for now)
+* a Category: `heads.viewcategory.<categoryname>`\
+`heads.viewcategory.*` will unlock all Categories and Heads for the Player (If you only want the Categories to be unlocked you need to copy [this](https://paste.ee/p/1Qyed) Permissions List for now)
   * heads.viewCategory.alphabet
   * heads.viewCategory.characters
   * heads.viewCategory.devices
